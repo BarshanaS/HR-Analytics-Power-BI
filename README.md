@@ -1,6 +1,7 @@
+
 # HR Analytics Dashboard | Power BI
 
-An interactive 3-page Power BI dashboard analysing employee attrition and workforce patterns using a synthetic dataset of 30,000 employees.
+An interactive 3-page Power BI dashboard analysing employee attrition and workforce patterns using a synthetic HR dataset of 30,000 employees.
 
 ## Dashboard Preview
 
@@ -14,7 +15,11 @@ To understand employee attrition patterns and explore factors associated with hi
 
 ## Dataset
 
-Synthetic HR dataset containing 30,000 employee records, created for learning and portfolio demonstration purposes. No real employee or company data is used.
+- 30,000 synthetic employee records.
+- Hiring period: 2012–2025.
+- Employee exit data available until 31 October 2026.
+- Created for learning and portfolio demonstration purposes.
+- No real employee or company data is used.
 
 ## Tools and Skills
 
@@ -35,7 +40,7 @@ Synthetic HR dataset containing 30,000 employee records, created for learning an
 ## Key Findings
 
 - Out of 30,000 employees, 25,418 are active and 4,582 have exited, resulting in an overall attrition rate of 15.27%.
-- Attrition is higher among employees working overtime (22.5%) compared with those not working overtime (12.4%).
+- Employees working overtime show 22.5% attrition compared with 12.4% among employees not working overtime.
 - Sales has the highest departmental attrition rate (17.2%), while Human Resources has the lowest (14.2%).
 - Employees under 25 have the highest attrition rate (17.5%).
 - Employees with 0–2 years of tenure show 17.4% attrition compared with approximately 13.5% for employees with 3+ years of tenure.
@@ -48,19 +53,22 @@ Synthetic HR dataset containing 30,000 employee records, created for learning an
 - Review overtime patterns and workload distribution.
 - Strengthen onboarding and employee support during the first two years.
 - Focus retention efforts on departments with higher attrition.
-- Monitor job satisfaction regularly.
+- Monitor employee job satisfaction regularly.
 
-## Files
+## Project Files
 
 - `HR Analytics Dashboard.pbix` – Power BI report
-- `HR_Analytics_Dashboard_Barshana_S.pdf` – Full dashboard PDF
+- `HR_Analytics_Dashboard_Barshana_S.pdf` – Full 3-page dashboard PDF
+- `ScreenshotsHR_Analytics_Dashboard.png` – Dashboard preview image
 
 ## Note
 
-All data and insights are fictional and intended for educational and portfolio demonstration purposes only.
+This project uses a synthetic dataset. All data and insights are fictional and intended for educational and portfolio demonstration purposes only.
 
 ## Author
 
-**Barshana S** – Aspiring Data Analyst
+**Barshana S**  
+Aspiring Data Analyst
 
 Portfolio: https://barshanas.github.io/
+GitHub: https://github.com/BarshanaS
