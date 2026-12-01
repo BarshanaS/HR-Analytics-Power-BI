@@ -3,12 +3,6 @@
 
 An interactive 3-page Power BI dashboard analysing employee attrition and workforce patterns using a synthetic HR dataset of 30,000 employees.
 
-## Dashboard Preview
-
-![HR Analytics Dashboard](ScreenshotsHR_Analytics_Dashboard.png)
-
-**Full 3-page dashboard:** [View Dashboard PDF](HR_Analytics_Dashboard_Barshana_S.pdf)
-
 ## Objective
 
 To understand employee attrition patterns and explore factors associated with higher attrition, including department, age, tenure, job satisfaction, salary and overtime.
@@ -71,4 +65,9 @@ This project uses a synthetic dataset. All data and insights are fictional and i
 Aspiring Data Analyst
 
 Portfolio: https://barshanas.github.io/
+
 GitHub: https://github.com/BarshanaS
+
+## Dashboard Preview
+
+![HR Analytics Dashboard](ScreenshotsHR_Analytics_Dashboard.png)
