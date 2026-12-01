@@ -54,6 +54,8 @@ To understand employee attrition patterns and explore factors associated with hi
 
 ![HR Analytics Dashboard](ScreenshotsHR_Analytics_Dashboard.png)
 
+Full 3-page dashboard (PDF): [View Dashboard PDF](HR_Analytics_Dashboard_Barshana_S.pdf)
+
 ## Note
 
 This project uses a synthetic dataset. All data and insights are fictional and intended for educational and portfolio demonstration purposes only.
