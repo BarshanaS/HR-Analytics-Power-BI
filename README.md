@@ -49,11 +49,6 @@ To understand employee attrition patterns and explore factors associated with hi
 - Focus retention efforts on departments with higher attrition.
 - Monitor employee job satisfaction regularly.
 
-## Project Files
-
-- `HR Analytics Dashboard.pbix` – Power BI report
-- `HR_Analytics_Dashboard_Barshana_S.pdf` – Full 3-page dashboard PDF
-- `ScreenshotsHR_Analytics_Dashboard.png` – Dashboard preview image
 
 ## Dashboard Preview
 
