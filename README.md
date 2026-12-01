@@ -4,7 +4,7 @@ An interactive 3-page Power BI dashboard analysing employee attrition and workfo
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Screenshots/HR_Analytics_Dashboard.png)
+![HR Analytics Dashboard](ScreenshotsHR_Analytics_Dashboard.png)
 
 **Full 3-page dashboard:** [View Dashboard PDF](HR_Analytics_Dashboard_Barshana_S.pdf)
 
