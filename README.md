@@ -55,6 +55,10 @@ To understand employee attrition patterns and explore factors associated with hi
 - `HR_Analytics_Dashboard_Barshana_S.pdf` – Full 3-page dashboard PDF
 - `ScreenshotsHR_Analytics_Dashboard.png` – Dashboard preview image
 
+## Dashboard Preview
+
+![HR Analytics Dashboard](ScreenshotsHR_Analytics_Dashboard.png)
+
 ## Note
 
 This project uses a synthetic dataset. All data and insights are fictional and intended for educational and portfolio demonstration purposes only.
@@ -68,6 +72,3 @@ Portfolio: https://barshanas.github.io/
 
 GitHub: https://github.com/BarshanaS
 
-## Dashboard Preview
-
-![HR Analytics Dashboard](ScreenshotsHR_Analytics_Dashboard.png)
